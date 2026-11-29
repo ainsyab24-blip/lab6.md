@@ -9,7 +9,7 @@
 
 ### 1.0 Start server
 
-![Start server](images/1.0-start-server.png)
+![Start server]()
 ![Nmap scan of localhost](images/1.0-nmap-localhost.png)
 ![Nmap options](images/1.0-nmap-options.png)
 
